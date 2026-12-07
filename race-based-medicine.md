@@ -1,4 +1,3 @@
-```markdown
 # Definition (peptide–HLA-targeted T-cell engager)
 
 A peptide–HLA-targeted T-cell engager is a bispecific protein drug that binds a specified peptide presented by a specified human leukocyte antigen (HLA) molecule on one cell and CD3 on a T cell. By bridging the two cells, it activates the T cell, which can release cytotoxic and inflammatory molecules against the peptide–HLA-bearing cell.
@@ -119,4 +118,3 @@ These confirm high intra-African diversity, refine country-level frequencies, id
 10. Newest primary sources: full-length NGS of >1,000 East/West African individuals (Rosario et al. and related 2025–2026 publications) and high-resolution Class I diversity analyses of Eastern and Southern African populations (2025). These should be consulted for exact counts, haplotypes, and supplementary tables. AFND remains the central aggregator.
 
 **Summary recommendation:** The expanded data strengthen confidence in the original strong SSA markers (especially B*42:01, B*58:02, selected A and C alleles) while quantifying country-level variation. For peptide–HLA engagers, statistical enrichment is real and sometimes very high between selected groups, but coverage is partial and peptide presentation is an absolute additional requirement.
-```
