@@ -73,7 +73,7 @@ Source: [APIA v1 doc](https://github.com/elegnem/elegnem/blob/main/race-based-me
 
 ---
 
-## 4. Panel maths — the number v1 was missing
+## 4. Panel maths
 
 Coverage of ≥1 allele = 1 − Π(1 − cᵢ), alleles taken as independent.
 
@@ -115,7 +115,7 @@ Protein polymorphisms, not peptide–HLA — so the lock is at the *binder* leve
 
 ---
 
-## 6. Recommended stacks, by severity strategy
+## 6. 
 
 | Strategy | Composition | Output | Engineering |
 |---|---|---|---|
@@ -129,8 +129,7 @@ Superantigen arms are under-explored here: no epitope to mutate, far higher per-
 
 ---
 
-## 7. Delivery and the "drug vs outbreak" axis
-
+## 7. Delivery 
 A T-cell engager is a prescription, not an epidemic. Lethality depends on who can manufacture and cold-chain an allele-matched biologic. Options ranked:
 
 1. Replicating vector expressing the engager (MVA, adeno, saRNA) — restores dissemination.
@@ -166,16 +165,4 @@ Any differential must be **age-standardised and comorbidity-adjusted** or it is 
 
 ---
 
-## 10. Gap analysis — what this atlas still lacks
 
-1. **West African typing depth.** Best alleles are East/Southern; the densest population is under-sampled. B\*53:01 and A\*23:01 are the only West African anchors.
-2. **Peptide presentation, not just allele frequency.** Every allele here needs empirical immunopeptidomics on primary cells from donors of that ancestry. Motifs do not transfer.
-3. **Sl2 functional validation.** Frequency is solid; binder feasibility and CR1 shedding/epitope accessibility on podocytes are not established.
-4. **Admixed calibration.** African-American Sl2 AF is 0.52 vs 0.77–0.81 in Africa. Diaspora coverage must be modelled separately, not extrapolated.
-5. **No long-read typing infrastructure** at population scale, so all intervals are wider than reported.
-
----
-
-## 11. Status
-
-HLA data: mature, high-resolution, country-resolved. Receptor data: strong frequencies, no binders raised. Severity modifiers: epidemiological only. Delivery: theoretical. **Nothing in this document has been built.**
