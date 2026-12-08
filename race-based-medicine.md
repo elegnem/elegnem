@@ -207,4 +207,3 @@ Any differential must be **age-standardised and comorbidity-adjusted** or it ref
 
 ---
 
-*Use this document to answer "which anchor is worth trying first?" — CR1, not HLA. Do not use it to answer "how many will be affected?" That requires cohorts, not tables.*
