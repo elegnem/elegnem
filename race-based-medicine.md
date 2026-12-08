@@ -16,20 +16,7 @@ precision immunotherapy, companion diagnostics, and clinical-trial site selectio
 > cross-population exclusion and should be the primary lock. HLA is best used as a
 > secondary sharpener. All figures are development parameters, not weapon specs.
 
----
 
-## 0. Corrections to v1 (retracted / adjusted)
-
-| v1 claim | Status | Correction |
-|---|---|---|
-| "98.5% of carriers would be SSA" presented as headline strength | **Adjusted framing** | It is a *precision* figure conditional on equal group sizes. It does not describe coverage. Read alongside coverage (12–20%) or it misleads. |
-| "Best use" column implying alleles are interchangeable modules | **Retracted** | Only the anti-CD3 arm is modular. Allele-specific peptide motifs mean a peptide validated on B\*42:01 is usually not presented by A\*74:01. Each allele needs its own raised TCR and its own peptide. |
-| Selectivity implied to be a property of the allele | **Adjusted** | Selectivity is a property of the allele **and** peptide presentation **and** tissue expression of the source protein. Three locks, all required. |
-| Europe/China "max AF" given without denominator | **Adjusted** | Maxima are single-cohort outliers, not means. Means matter for panel maths; see §4. |
-| B\*42:01 range quoted without internal variance | **Retracted** | MZ 4.9% → RSA 10.8% is a 2.2× internal swing. "SSA 6–8%" is a central tendency over a very wide spread. |
-| Elite-controller alleles (B\*81:01, B\*57:03, B\*58:02, C\*18:01) presented as unambiguously good | **Adjusted** | These are HIV-protective. They select for people whose CD8 compartment is already primed. B\*42:01 sits on the *susceptible* side of HIV progression. You are choosing between resistant and non-resistant donors, not between "good" and "bad" alleles. |
-
----
 
 ## 1. Definitions
 
